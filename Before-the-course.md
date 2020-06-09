@@ -41,7 +41,7 @@ NB. The editor chosen here is only for simple "commit" messages, so you do not n
 
 ### Aside: Default editor
 
-If you do not set an editor, the default will be [*vi*](https://www.thegeekdiary.com/basic-vi-commands-cheat-sheet/). This is a great editor to work with, *if you are familiar with it*! If you are not familiar with this editor, it is not intuitive to work with. 
+If you do not set an editor, the default will be [**vi**](https://www.thegeekdiary.com/basic-vi-commands-cheat-sheet/). This is a great editor to work with, *if you are familiar with it*! If you are not familiar with this editor, it is not intuitive to work with. 
 
 Make sure you choose an editor you can work with simply and easily! 
 
