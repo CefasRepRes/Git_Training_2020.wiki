@@ -21,7 +21,7 @@ Each session will have a combination of presentations and practical exercises.
   * Use of GitHub 
 
 ### Day 2
-* **14:00-15:30: [Further ways to manage your own projects](https://www.dropbox.com/s/ejdujp5f79uplyr/introduction_GitHub_2_dummy.pdf?dl=0)**  
+* **14:00-16:00: [Further ways to manage your own projects](https://www.dropbox.com/s/ejdujp5f79uplyr/introduction_GitHub_2_dummy.pdf?dl=0)**  
   * When mistakes happen. 
   * Creating branches 
 
