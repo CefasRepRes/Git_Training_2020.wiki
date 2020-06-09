@@ -13,7 +13,7 @@ If you don't yet have one, create a [free account](https://github.com/pricing) o
 You shouldn't need administrator rights.
 
 ### IMPORTANT: 
-In the Windows instalation wizard accept all the default settings **except for the default text editor**. If you are not familiar with any of the editors **choose Notepad or Notepad++**. 
+In the Windows instalation wizard accept all the default settings **except for the default text editor**. If you are not familiar with any of the editors **choose notepad or Notepad++**. 
 
 
 ## III - Test the instalation
@@ -24,18 +24,18 @@ In the Windows instalation wizard accept all the default settings **except for t
 `git version x.y.z`
 where x.y.z. is the version you installed.
 
-3. Test that the your editor of choice is correctly setup to work with git by running the following on the command line (copy+paste).
+3. Check your editor of choice is correctly setup by running the following on the command line (copy+paste).
 
 ```
 git config -- core.editor
 ```
-The response should tell you which editor you chose on startup. 
+The response should match the editor you chose on startup. 
 
-If the path is not what you expected, you can choose a different editor as follows: 
+If the response is not what you expected, you can choose a different editor as follows e.g.: 
 ```
 git config --global core.editor "notepad"
 ```
-Replace notepad with whatever editor you prefer, as suggested [here](https://help.github.com/en/articles/associating-text-editors-with-git).
+You can replace notepad with whatever editor you prefer, as suggested [here](https://help.github.com/en/articles/associating-text-editors-with-git).
 
 NB. The editor chosen here is only for simple "commit" messages, so you do not need anything fancy - simpler the better! Your choice will not determine the editor you use for regular day-to-day coding work.  
 
