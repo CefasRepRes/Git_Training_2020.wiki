@@ -39,6 +39,12 @@ You can replace notepad with whatever editor you prefer, as suggested [here](htt
 
 NB. The editor chosen here is only for simple "commit" messages, so you do not need anything fancy - simpler the better! Your choice will not determine the editor you use for regular day-to-day coding work.  
 
+### Aside: Default editor
+
+If you do not set an editor, the default will be [*vi*](https://www.thegeekdiary.com/basic-vi-commands-cheat-sheet/). This is a great editor to work with, *if you are familiar with it*! If you are not familiar with this editor, it is not intuitive to work with. 
+
+Make sure you choose an editor you can work with simply and easily! 
+
 
 ## VI - Bring code/projects you want to track
 
