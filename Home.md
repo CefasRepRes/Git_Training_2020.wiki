@@ -25,12 +25,12 @@ From the comfort of your own home!
 
 ## Before the Course
 
-Please see instructions [here](https://github.com/CefasRepRes/Git_Training_2019/wiki/Before-the-course) for things to do in preparation for the course. 
+Please see instructions [here](https://github.com/CefasRepRes/Git_Training_2020/wiki/Before-the-course) for things to do in preparation for the course. 
 
 
 ## On the Day
 
-The course will run over three days. A rough schedule can be found [here](https://github.com/CefasRepRes/Git_Training_2019/wiki/Schedule).
+The course will run over three days. A rough schedule can be found [here](https://github.com/CefasRepRes/Git_Training_2020/wiki/Schedule).
 
 The online event will be hosted through UEA Blackboard. Links to the event will be shared with those registered. You will not need a UEA account to access the event. 
 
