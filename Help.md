@@ -17,9 +17,10 @@ A graphical summary of key commands is shown below:
 
 After the course you will understand the git paradigm and how to do the most important operations from the command line. Still you might prefer to use a git application with a GUI, or perhaps integrated with your editor or IDE, such as RStudio. Below is a list of such clients by operating system.
 
-[https://git-scm.com/downloads/guis
+* [https://git-scm.com/downloads/guis
 ](https://git-scm.com/downloads/guis)
-[Review of most popular git clients.](https://www.hostinger.co.uk/tutorials/best-git-gui-clients/)
+
+* [Review of most popular git clients.](https://www.hostinger.co.uk/tutorials/best-git-gui-clients/)
 
 ## Cefas Help
 
