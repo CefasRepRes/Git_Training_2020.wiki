@@ -11,9 +11,9 @@ Each session will have a combination of presentations and practical exercises.
 
 ### Day 1
 
-* **14:00-14:45 – [Installation and Introduction to Command Line](Before-the-Course)** 
-  * Testing installation
-  * Introduction to command line basics
+* **14:00-14:45 – Installation and Introduction to Command Line** 
+  * [Testing installation](Before-the-Course)
+  * Introduction to [command line basics](https://www.dropbox.com/s/77d9xu3qciwssum/Command%20Line%20Cheat%20Sheet.pdf?dl=0)
 
 * **14:45-16:00 - [Introduction to Git & GitHub](https://www.dropbox.com/s/wv9acl0rodoizcr/Introduction_GitHub_1_dummy.pdf?dl=0)** 
   * Why use version control, what is Git/GitHub? 
