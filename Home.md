@@ -22,8 +22,6 @@ Instructors:
 
 From the comfort of your own home! 
 
-This course will run online, through UEA Blackboard. Links to the event will be shared those registered closer to the time. For Cefas staff, you do not need a UEA account. 
-
 
 ## Before the Course
 
@@ -33,6 +31,8 @@ Please see instructions [here](https://github.com/CefasRepRes/Git_Training_2019/
 ## On the Day
 
 The course will run over three days. A rough schedule can be found [here](https://github.com/CefasRepRes/Git_Training_2019/wiki/Schedule).
+
+The online event will be hosted through UEA Blackboard. Links to the event will be shared with those registered. You will not need a UEA account to access the event. 
 
 It is recommended that you use the [Chrome](https://www.google.com/chrome/) internet browser to access the Blackboard event link.
 
