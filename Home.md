@@ -14,7 +14,7 @@ Instructors:
 ## When
 
 * Tuesday 16th June, 14:00-16:00
-* Wednesday 17th June, 14:00-15:30
+* Wednesday 17th June, 14:00-16:00
 * Thursday 18th June, 14:00-15:30
 
 
