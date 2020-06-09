@@ -18,12 +18,12 @@ Each session will have a combination of presentations and practical exercises.
 * **14:45-16:00 - [Introduction to Git & GitHub](https://www.dropbox.com/s/wv9acl0rodoizcr/Introduction_GitHub_1_dummy.pdf?dl=0)** 
   * Why use version control, what is Git/GitHub? 
   * Basic Git workflow
+  * Use of GitHub 
 
 ### Day 2
 * **14:00-15:30: [Further ways to manage your own projects](https://www.dropbox.com/s/ejdujp5f79uplyr/introduction_GitHub_2_dummy.pdf?dl=0)**  
   * When mistakes happen. 
   * Creating branches 
-  * Further use of GitHub 
 
 ### Day 3
 * **14:00-15:00: [How to collaborate?](https://www.dropbox.com/s/hai11emmw9or55p/Introduction_GitHub_3_dummy.pdf?dl=0)** 
