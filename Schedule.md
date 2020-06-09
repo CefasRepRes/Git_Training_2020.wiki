@@ -28,8 +28,8 @@ Each session will have a combination of presentations and practical exercises.
 ### Day 3
 * **14:00-15:00: [How to collaborate?](https://www.dropbox.com/s/hai11emmw9or55p/Introduction_GitHub_3_dummy.pdf?dl=0)** 
   * Access permissions  
-  * How to clone or fork repositories?
   * Benefits of Organisations
+  * How to clone or fork repositories?
   * Sharing in practice.
 
 * **15:00-15:30: Personal practice/ Q&A** 
