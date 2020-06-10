@@ -15,7 +15,7 @@ Each session will have a combination of presentations and practical exercises.
   * [Testing installation](Before-the-Course)
   * Introduction to [command line basics](https://www.dropbox.com/s/77d9xu3qciwssum/Command%20Line%20Cheat%20Sheet.pdf?dl=0)
 
-* **14:45-16:00 - [Introduction to Git & GitHub](https://www.dropbox.com/s/wv9acl0rodoizcr/Introduction_GitHub_1_dummy.pdf?dl=0)** 
+* **14:45-16:00 - [Introduction to Git & GitHub](https://www.dropbox.com/s/hpweedaq2ilf6iy/Introduction_GitHub_1_dummy.pdf?dl=0)** 
   * Why use version control, what is Git/GitHub? 
   * Basic Git workflow
   * Use of GitHub 
