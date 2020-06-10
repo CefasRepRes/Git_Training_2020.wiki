@@ -51,10 +51,12 @@ Make sure you choose an editor you can work with simply and easily!
 In the last session, you will have the chance to organise some of your existing code into a repository and to put it online in a GitHub repository. Think ahead of what will be your first repository!
 
 
-## Optional: GitHub Desktop & RStudio
+## Optional: GitHub Desktop or RStudio
 
 The course will focus on using git commands from the command line. 
 
-After the course, if you'd prefer to use a graphical interface, you can install [GitHub Desktop](https://desktop.github.com/). This is a graphical user interface specifically designed to interface with repositories hosted on GitHub.com (macOS and Windows versions only). 
+After the course, if you'd prefer to use a graphical interface, there are a numbr of options you could consider. More information is available in the links provided [here](https://github.com/CefasRepRes/Git_Training_2020/wiki/Help#git-clients-with-graphical-user-interface-gui).
+
+[GitHub Desktop](https://desktop.github.com/) provides a graphical user interface specifically designed to interface with repositories hosted on GitHub.com (macOS and Windows versions only). 
 
 If you are an RStudio user it is possible to do basic git operations from the IDE. See these instructions on [how to integrate git with RStudio](https://support.rstudio.com/hc/en-us/articles/200532077-Version-Control-with-Git-and-SVN).
