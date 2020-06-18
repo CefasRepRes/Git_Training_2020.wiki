@@ -35,3 +35,12 @@ Each session will have a combination of presentations and practical exercises.
 * **15:00-15:30: Personal practice/ Q&A** 
   * Test all the above with your own projects.
   * Summary of some FAQs
+
+## Feedback
+
+At the end of the course, we would really appreciate your feedback [here](https://forms.gle/B4RpEzYvmUHDkpH66).
+
+All responses will be anonymous. 
+
+
+
